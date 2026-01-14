@@ -8,7 +8,7 @@ The project explores an unsupervised intrusion detection framework that leverage
 
 ---
 
-## 🔍 Overview
+## Overview
 
 Web applications remain a primary target for modern cyberattacks such as SQL injection, cross-site scripting (XSS), and brute-force authentication attempts. Traditional intrusion detection systems (IDS) often depend on signature-based or supervised learning techniques, which struggle to generalize to previously unseen or zero-day attacks.
 
@@ -16,7 +16,7 @@ This project proposes a **fully unsupervised, anomaly-based IDS** using a deep a
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - Fully **unsupervised anomaly detection** (no labeled attack data required)
 - Deep **symmetric autoencoder** implemented in PyTorch
@@ -31,7 +31,7 @@ This project proposes a **fully unsupervised, anomaly-based IDS** using a deep a
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 The implemented autoencoder is a fully connected, symmetric neural network:
 
@@ -52,7 +52,7 @@ Anomalies are detected when the reconstruction error exceeds a predefined thresh
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **Dataset:** CIC-IDS2017  
 - **Source:** Canadian Institute for Cybersecurity (CIC)
@@ -69,7 +69,7 @@ Anomalies are detected when the reconstruction error exceeds a predefined thresh
 
 ---
 
-## 🧪 Experimental Results
+## Experimental Results
 
 | Model | Accuracy | Precision | Recall | F1-score |
 |------|---------|-----------|--------|----------|
