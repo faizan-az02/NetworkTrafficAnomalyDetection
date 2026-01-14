@@ -1,5 +1,21 @@
 # Deep Learning–Driven Anomaly Detection for Web-Based Intrusions
 
+Research Motivation & Contribution
+
+Most existing web intrusion detection systems rely on supervised learning, requiring extensive labeled attack data. While effective for known threats, these approaches fail to generalize beyond the limited set of attacks seen during training, making them ineffective against zero-day and evolving web-based intrusions.
+
+This research project was proposed as a direct response to that limitation. Instead of learning explicit attack patterns, we model normal (benign) web traffic behavior only, enabling the system to detect previously unseen and novel attacks as deviations from learned normality.
+
+By formulating intrusion detection as an unsupervised anomaly detection problem, this work:
+
+Eliminates dependence on labeled attack datasets
+
+Improves robustness against zero-day web attacks
+
+Generalizes better to real-world, dynamic threat environments
+
+The proposed deep autoencoder–based framework demonstrates how learning the latent structure of benign traffic can provide a scalable and adaptable alternative to traditional supervised IDS models, especially in scenarios where attack patterns are incomplete, outdated, or unknown.
+
 This repository provides the official implementation and supporting resources for the research paper:
 
 **“A Deep Learning–Driven Anomaly Detection Model for Web-Based Intrusions Using Autoencoders”**
